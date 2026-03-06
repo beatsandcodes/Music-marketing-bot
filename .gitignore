@@ -1,0 +1,25 @@
+# ─── Secrets (never commit this file) ───
+*.env
+.env
+
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ─── Generated data ───
+uploads/
+clips/
+logs/
+content_queue.db
+*.txt
+
+# ─── IDE ───
+.vscode/
+.idea/
+*.swp
+*.swo
